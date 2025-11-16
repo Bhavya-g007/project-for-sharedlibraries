@@ -11,7 +11,7 @@ pipeline {
         dockerTag = "${branchName}-${imageVersion}-${env.BUILD_NUMBER}"
         gitRepoURL = "https://github.com/artisantek/may2025-project.git"
     }
-    
+    agent any
     stages {
         stage('Git Checkout') {
             steps {
