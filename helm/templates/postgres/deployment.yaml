@@ -4,7 +4,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: {{ .Values.postgres.name }}
-  namespace: {{ .Values.global.namespace }}
   labels:
     app: {{ .Values.postgres.name }}
 spec:
